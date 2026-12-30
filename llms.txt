@@ -20,3 +20,6 @@
 
 ## 完整版
 - [完整公開資料](llms-full.txt)
+
+## 協作回報
+- [回報格式](report-format.txt)
